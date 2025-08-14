@@ -1,4 +1,4 @@
-# React Quiz App
+# Quiz App Using SvelteKit
 
 A modern, interactive quiz application built with **SvelteKit**, featuring a beautiful UI, smooth animations, and robust state management.
 
